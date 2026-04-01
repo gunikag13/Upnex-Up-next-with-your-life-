@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upnex - AI Career Copilot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-mark">U</div>
+        <div>
+          <p class="eyebrow">Career Copilot</p>
+          <h1>Upnex</h1>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="Main navigation">
+        <button class="nav-link active" data-route="landing">Start</button>
+        <button class="nav-link" data-route="onboarding">Onboarding</button>
+        <button class="nav-link" data-route="recommendations">Careers</button>
+        <button class="nav-link" data-route="dashboard">Dashboard</button>
+        <button class="nav-link" data-route="roadmap">Roadmap</button>
+        <button class="nav-link" data-route="tasks">Tasks</button>
+        <button class="nav-link" data-route="teacher">AI Teacher</button>
+        <button class="nav-link" data-route="resume">Resume Lab</button>
+        <button class="nav-link" data-route="mentors">Mentors</button>
+        <button class="nav-link" data-route="about">About Us</button>
+      </nav>
+
+      </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <h2 id="page-title">Up next in your life.</h2>
+        </div>
+        <div class="topbar-actions">
+          <div class="status-pill">
+            <span class="dot"></span>
+            <span>Mock Data Mode</span>
+          </div>
+          <button class="ghost-button" data-route-target="dashboard">Open Dashboard</button>
+        </div>
+      </header>
+
+      <section class="view active" id="landing-view">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="hero-kicker">
+              <p class="eyebrow">AI Career Copilot</p>
+              <span class="signal-badge">From confusion to momentum</span>
+            </div>
+            <h3>Stop guessing your future. Start building it with a system.</h3>
+            <p class="hero-text">
+              Upnex is not another advice page. It is a guided career engine that shows a student
+              what fits, what to learn, what to do today, and how to keep moving until they become internship-ready.
+            </p>
+            <div class="hero-proof">
+              <div class="proof-card">
+                <strong>Career clarity</strong>
+                <span>Matches students to paths that fit their interests and strengths.</span>
+              </div>
+              <div class="proof-card">
+                <strong>Execution engine</strong>
+                <span>Turns roadmap steps into daily actions so users stop freezing.</span>
+              </div>
+              <div class="proof-card">
+                <strong>Always-on teacher</strong>
+                <span>Explains hard things simply when the student gets stuck.</span>
+              </div>
+            </div>
+            <div class="hero-actions">
+              <button class="primary-button" data-route-target="onboarding">Build My Career Path</button>
+              <button class="secondary-button" data-route-target="recommendations">Watch The Journey</button>
+            </div>
+            <div class="hero-metrics">
+              <div class="metric-card">
+                <span class="metric-value">1</span>
+                <span class="metric-label">student profile becomes a clear direction</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">4</span>
+                <span class="metric-label">stages: discover, plan, execute, learn</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">0</span>
+                <span class="metric-label">random advice tabs needed after Upnex</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="panel-card">
+              <p class="eyebrow">Transformation map</p>
+              <div class="transformation">
+                <div class="state-card negative">
+                  <span class="state-label">Before Upnex</span>
+                  <ul class="state-list">
+                    <li>too many opinions</li>
+                    <li>no clear path</li>
+                    <li>no idea what to do next</li>
+                  </ul>
+                </div>
+                <div class="state-arrow">-></div>
+                <div class="state-card positive">
+                  <span class="state-label">After Upnex</span>
+                  <ul class="state-list">
+                    <li>career selected with logic</li>
+                    <li>roadmap ready</li>
+                    <li>tasks, learning, and progress tracked</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div class="panel-card accent">
+              <p class="eyebrow">Why this matters</p>
+              <p>Students do not fail because they lack ambition. They fail because nobody turns ambition into a clear, usable operating system.</p>
+            </div>
+            <div class="panel-card promise-card">
+              <p class="eyebrow">The promise</p>
+              <h4>Every student should leave with a plan, not panic.</h4>
+              <p>That is the feeling this UI should sell in the first five seconds.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="feature-grid" id="landing-features"></div>
+
+        <div class="section-header compact">
+          <div>
+            <p class="eyebrow">Student journey</p>
+            <h3>How Upnex helps a student</h3>
+          </div>
+          <p class="section-note">This is the actual product flow you should design around.</p>
+        </div>
+        <div class="flowchart" id="student-flowchart"></div>
+      </section>
+
+      <section class="view" id="onboarding-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Step 1</p>
+            <h3>Sign in, then build your student profile.</h3>
+          </div>
+          <p class="section-note">Choose how you want to continue, then tell Upnex a little about yourself.</p>
+        </div>
+
+        <div class="onboarding-stack">
+          <section class="auth-shell">
+            <div class="auth-panel">
+              <div class="auth-toggle" role="tablist" aria-label="Authentication mode">
+                <button type="button" class="auth-tab active" data-auth-mode="signin">Sign In</button>
+                <button type="button" class="auth-tab" data-auth-mode="signup">Sign Up</button>
+              </div>
+
+              <form id="auth-form" class="auth-form">
+                <label>
+                  Email
+                  <input type="email" name="email" placeholder="student@example.com" required>
+                </label>
+                <label>
+                  Password
+                  <input type="password" name="password" placeholder="Enter password" required>
+                </label>
+                <label id="signup-name-field">
+                  Full name
+                  <input type="text" name="authName" placeholder="Enter your full name">
+                </label>
+                <label id="signup-confirm-field">
+                  Confirm password
+                  <input type="password" name="confirmPassword" placeholder="Re-enter password">
+                </label>
+
+                <div class="form-actions">
+                  <button type="submit" class="primary-button" id="auth-submit-button">Continue to Profile</button>
+                  <button type="button" class="secondary-button google-button" id="google-auth-button">Sign In with Google</button>
+                </div>
+              </form>
+
+              <p class="auth-note" id="auth-note">Continue with email or use Google to move ahead.</p>
+            </div>
+          </section>
+
+          <section class="profile-shell" id="profile-shell" hidden>
+            <div class="section-header compact">
+              <div>
+                <p class="eyebrow">Step 2</p>
+                <h3>Answer a few questions so Upnex can personalize the path.</h3>
+              </div>
+              <p class="section-note">This onboarding asks 10 short questions about the student, goals, and current starting point.</p>
+            </div>
+
+            <form id="onboarding-form" class="form-grid">
+              <label>
+                Full name
+                <input type="text" name="name" placeholder="Enter your full name" required>
+              </label>
+              <label>
+                Age range
+                <select name="ageRange" required>
+                  <option>15-17</option>
+                  <option selected>18-20</option>
+                  <option>21-23</option>
+                  <option>24+</option>
+                </select>
+              </label>
+              <label>
+                Education level
+                <select name="education" required>
+                  <option>1st year college</option>
+                  <option>2nd year college</option>
+                  <option>3rd year college</option>
+                  <option>Final year college</option>
+                </select>
+              </label>
+              <label>
+                Field of study
+                <input type="text" name="fieldOfStudy" placeholder="Enter your field of study" required>
+              </label>
+              <label class="wide">
+                Interests
+                <input type="text" name="interests" placeholder="List your interests" required>
+              </label>
+              <label class="wide">
+                Strengths
+                <input type="text" name="strengths" placeholder="List your strengths" required>
+              </label>
+              <label class="wide">
+                Current skills
+                <input type="text" name="skills" placeholder="List your current skills" required>
+              </label>
+              <label class="wide">
+                Biggest challenge right now
+                <input type="text" name="challenge" placeholder="Describe your biggest challenge right now" required>
+              </label>
+              <label class="wide">
+                Goal
+                <input type="text" name="goal" placeholder="Describe your main goal" required>
+              </label>
+              <label>
+                Preferred work style
+                <select name="workStyle" required>
+                  <option>Creative and visual</option>
+                  <option>Technical and hands-on</option>
+                  <option>Analytical and research-based</option>
+                  <option>People-facing and collaborative</option>
+                </select>
+              </label>
+              <label>
+                Weekly time
+                <select name="time" required>
+                  <option>5 hrs/week</option>
+                  <option>10 hrs/week</option>
+                  <option>15 hrs/week</option>
+                  <option>20+ hrs/week</option>
+                </select>
+              </label>
+
+              <div class="form-actions wide">
+                <button type="submit" class="primary-button">Generate My Path</button>
+                <button type="button" class="secondary-button" id="fill-demo">Use Demo Answers</button>
+              </div>
+              <p class="auth-note wide" id="onboarding-note">Complete every answer to generate your path.</p>
+            </form>
+          </section>
+        </div>
+      </section>
+
+      <section class="view" id="recommendations-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Step 2</p>
+            <h3>Career matches</h3>
+          </div>
+          <p class="section-note" id="match-note">These are example recommendations generated from the onboarding answers.</p>
+        </div>
+        <div class="card-grid" id="recommendation-cards"></div>
+      </section>
+
+      <section class="view" id="dashboard-view">
+        <div class="dashboard-grid">
+          <article class="big-card spotlight">
+            <p class="eyebrow">Selected path</p>
+            <h3 id="selected-career-title">Frontend Developer</h3>
+            <p id="selected-career-summary">A visual, product-facing path for someone who likes design, interfaces, and building useful experiences.</p>
+            <div class="progress-block">
+              <div class="progress-meta">
+                <span>Overall progress</span>
+                <strong id="overall-progress-label">38%</strong>
+              </div>
+              <div class="progress-bar">
+                <div class="progress-fill" id="overall-progress-bar"></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="small-card">
+            <p class="eyebrow">Current phase</p>
+            <h3 id="current-phase-title">Phase 2: JavaScript Basics</h3>
+            <p id="current-phase-copy">Learn variables, functions, arrays, and DOM basics using small UI tasks.</p>
+          </article>
+
+          <article class="small-card">
+            <p class="eyebrow">Today</p>
+            <h3 id="today-task-count">3 tasks ready</h3>
+            <p>Focus on one small step at a time. The point is progress, not panic.</p>
+          </article>
+
+          <article class="small-card">
+            <p class="eyebrow">Ask AI</p>
+            <h3>Need a simple explanation?</h3>
+            <button class="secondary-button full" data-route-target="teacher">Open AI Teacher</button>
+          </article>
+        </div>
+
+        <div class="section-header compact">
+          <div>
+            <p class="eyebrow">Quick view</p>
+            <h3>Next roadmap steps</h3>
+          </div>
+        </div>
+        <div class="list-stack" id="dashboard-roadmap-preview"></div>
+      </section>
+
+      <section class="view" id="roadmap-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Step 3</p>
+            <h3>Roadmap</h3>
+          </div>
+          <p class="section-note">Each phase should be small enough to understand and large enough to matter.</p>
+        </div>
+        <div class="timeline" id="roadmap-timeline"></div>
+      </section>
+
+      <section class="view" id="tasks-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Step 4</p>
+            <h3>Daily and weekly tasks</h3>
+          </div>
+          <p class="section-note">This is where the roadmap becomes real work.</p>
+        </div>
+        <div class="task-columns" id="task-columns"></div>
+      </section>
+
+      <section class="view" id="teacher-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">ELI5 support</p>
+            <h3>AI Teacher</h3>
+          </div>
+          <p class="section-note">This mock version answers common beginner questions with simple explanations.</p>
+        </div>
+
+        <div class="teacher-layout">
+          <div class="teacher-prompts">
+            <button class="prompt-chip">Explain JavaScript like I am 5</button>
+            <button class="prompt-chip">What is React?</button>
+            <button class="prompt-chip">How do I make a resume?</button>
+            <button class="prompt-chip">What project should I build first?</button>
+          </div>
+          <div class="chat-window" id="chat-window"></div>
+          <form id="teacher-form" class="chat-form">
+            <input id="teacher-input" type="text" placeholder="Ask a career or learning question">
+            <button type="submit" class="primary-button">Ask</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="view" id="resume-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Future scope</p>
+            <h3>Resume Lab</h3>
+          </div>
+         </div>
+
+        <div class="resume-grid">
+          <article class="resume-card">
+            <p class="eyebrow"></p>
+            <h3 id="resume-name">Gunika Gupta</h3>
+            <p id="resume-summary">Aspiring frontend developer focused on building clean, user-friendly web interfaces and shipping practical projects.</p>
+          </article>
+          <article class="resume-card">
+            <p class="eyebrow">Education</p>
+            <div id="resume-education" class="list-stack"></div>
+          </article>
+          <article class="resume-card">
+            <p class="eyebrow">Skills to highlight</p>
+            <ul id="resume-skills" class="tag-list"></ul>
+          </article>
+          <article class="resume-card wide">
+            <p class="eyebrow">Project bullets</p>
+            <div id="resume-projects" class="list-stack"></div>
+          </article>
+          <article class="resume-card wide">
+            <p class="eyebrow">Letter of recommendation</p>
+            <div class="recommendation-letter">
+              <p id="recommendation-intro">To whom it may concern,</p>
+              <p id="recommendation-body"></p>
+              <p id="recommendation-close"></p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="view" id="mentors-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Future scope</p>
+            <h3>Mentor and community layer</h3>
+          </div>
+          <p class="section-note">This is a placeholder MVP view based on the PDF's future features.</p>
+        </div>
+        <div class="card-grid" id="mentor-cards"></div>
+      </section>
+
+      <section class="view" id="about-view">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Team and docs</p>
+            <h3>About Us</h3>
+          </div>
+          <p class="section-note"></p>
+        </div>
+
+        <div class="about-grid">
+          <article class="small-card spotlight">
+            <p class="eyebrow">What Upnex is</p>
+            <h3>AI career guidance with execution support.</h3>
+            <p>
+              Upnex is designed to solve career confusion for students by guiding them from
+              self-discovery to roadmap, from roadmap to tasks, and from tasks to skill proof.
+            </p>
+            <div class="meta-row">
+              <span class="pill">Discover</span>
+              <span class="pill">Plan</span>
+              <span class="pill">Execute</span>
+              <span class="pill">Learn</span>
+            </div>
+          </article>
+
+          <article class="small-card">
+            <p class="eyebrow">PPT links</p>
+            <h3>Presentation files</h3>
+            <div class="list-stack">
+              <a class="resource-link" href="Upnex.pdf" target="_blank" rel="noopener noreferrer">Open `Upnex.pdf`</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
